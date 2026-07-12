@@ -1,0 +1,50 @@
+name: MoonInvariantKit CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  moonbit:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install MoonBit
+        run: |
+          curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash
+          echo "$HOME/.moon/bin" >> "$GITHUB_PATH"
+
+      - name: Show toolchain
+        run: |
+          moon version --all
+          moon update
+
+      - name: Check
+        run: moon check --target all
+
+      - name: Test wasm
+        run: moon test --target wasm
+
+      - name: Test wasm-gc
+        run: moon test --target wasm-gc
+
+      - name: Format check
+        run: |
+          moon fmt
+          git diff --exit-code
+
+      - name: API metadata check
+        run: |
+          moon info
+          git diff --exit-code
+
+      - name: CLI demo
+        run: moon run cmd/main
