@@ -65,10 +65,10 @@ def main() -> None:
     table = Table(
         [
             ["项目名称", "MoonInvariantKit：面向 MoonBit 的契约式校验与状态不变量基础库"],
-            ["参赛者", "待填写"],
-            ["联系方式", "待填写"],
-            ["GitHub 仓库", "待填写"],
-            ["GitLink 仓库", "待填写"],
+            ["参赛者", "韦耀光"],
+            ["联系方式", "19571935626"],
+            ["GitHub 仓库", "https://github.com/WYG-NN6/MoonInvariantKit"],
+            ["GitLink 仓库", "https://www.gitlink.org.cn/WYG-NN6/MoonInvariantKit"],
             ["项目方向", "MoonBit 软件质量基础设施 / 契约式校验基础库"],
             ["是否移植", "否，原创项目"],
         ],
@@ -115,7 +115,7 @@ def main() -> None:
         story.append(p(name, h2))
         story.append(p(text, body))
     story.append(Spacer(1, 2 * mm))
-    story.append(p("说明：参赛者、联系方式和仓库链接在正式提交前替换为实际信息。", small))
+    story.append(p("说明：本项目为原创 MoonBit 基础库，公开仓库以源码、测试、文档和 CI 为主要交付材料。", small))
     doc.build(story)
     print(OUT)
 

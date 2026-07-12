@@ -3,10 +3,10 @@
 ## 基本信息
 
 项目名称：MoonInvariantKit：面向 MoonBit 的契约式校验与状态不变量基础库  
-参赛者：待填写  
-联系方式：待填写  
-GitHub 仓库链接：待填写  
-GitLink 仓库链接：待填写  
+参赛者：韦耀光  
+联系方式：19571935626  
+GitHub 仓库链接：https://github.com/WYG-NN6/MoonInvariantKit  
+GitLink 仓库链接：https://www.gitlink.org.cn/WYG-NN6/MoonInvariantKit  
 项目方向：MoonBit 软件质量基础设施 / 契约式校验基础库  
 是否为移植项目：否，原创项目
 

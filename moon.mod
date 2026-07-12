@@ -1,10 +1,10 @@
-name = "placeholder/mooninvariantkit"
+name = "WYG-NN6/mooninvariantkit"
 
 version = "0.1.0"
 
 readme = "README.mbt.md"
 
-repository = "https://github.com/placeholder/MoonInvariantKit"
+repository = "https://github.com/WYG-NN6/MoonInvariantKit"
 
 license = "Apache-2.0"
 
