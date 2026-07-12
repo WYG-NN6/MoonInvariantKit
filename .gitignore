@@ -1,0 +1,11 @@
+.moon/
+_build/
+target/
+tmp/
+*.wasm
+*.wat
+*.js
+*.c
+__pycache__/
+.DS_Store
+Thumbs.db
